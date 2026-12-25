@@ -1,36 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Vedant Hegu — Personal Portfolio
 
-## Getting Started
+A portfolio exploring how hardware, software, and intelligent systems work together.
 
-First, run the development server:
+It brings together work across electronics, digital design, embedded systems, software engineering, and AI.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+> **Live website:** _Add the deployed URL here._
+
+---
+
+## About
+
+This portfolio is a place to document engineering work and the decisions behind it. Its dark, cinematic visual identity pairs a purple network background with glass-inspired surfaces and responsive layouts. Selected projects are presented through dedicated technical case studies.
+
+## Featured engineering work
+
+### AXI4-Lite SoC Subsystem
+
+A 32-bit Verilog AXI4-Lite subsystem with memory-mapped registers, a programmable counter and interrupt block, and GPIO. The portfolio case study covers its architecture, register map, and simulation-based verification.
+
+- [GitHub repository](https://github.com/Vedant-Hegu/AXI4-Lite_SoC_Subsystem)
+- Portfolio route: `/projects/axi4-lite-soc-explorer`
+
+### Bipedal Walker RL
+
+A PPO training project for Gymnasium’s `BipedalWalker-v3` environment, with custom reward shaping and evaluation-based best-checkpoint selection.
+
+- [GitHub repository](https://github.com/Vedant-Hegu/Bipedal_Walker_RL)
+- Portfolio route: `/projects/bipedal-walker-rl`
+
+### 8-Tap FIR Filter
+
+An 8-tap Verilog RTL filter presented with simulation and waveform analysis using Icarus Verilog and GTKWave.
+
+- A GitHub repository URL and dedicated case-study route are not configured in the portfolio source.
+
+## Features
+
+- Interactive featured-project showcase
+- Public GitHub repository gallery with search, language filtering, and sorting
+- Dedicated case studies for selected projects
+- Responsive layouts for desktop and mobile
+- Resume viewing and download
+- Email and GitHub contact links
+- Search metadata, `robots.txt`, and a generated sitemap
+
+## Technology stack
+
+- **Framework:** Next.js App Router, React, and TypeScript
+- **Styling:** Tailwind CSS and CSS Modules
+- **Visuals:** Canvas 2D API for the animated network background
+- **Platform features:** Next.js Image and Font optimization, plus a server-side route for the public GitHub API
+- **Tooling:** React Compiler
+
+## Project structure
+
+```text
+public/
+├── projects/                  # Project preview images
+└── Vedant_Hegu_Resume.pdf
+src/
+├── app/                       # Pages, metadata, and API routes
+├── components/
+│   ├── home/                  # Homepage interactive components
+│   └── projects/              # Showcase, repository gallery, case studies
+└── lib/                       # Shared site metadata helpers
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Getting started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```powershell
+git clone https://github.com/Vedant-Hegu/personal-portfolio.git
+cd personal-portfolio
+npm.cmd install
+npm.cmd run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Open [http://localhost:3000](http://localhost:3000).
 
-## Learn More
+## Build and validation
 
-To learn more about Next.js, take a look at the following resources:
+```powershell
+npx.cmd tsc --noEmit
+npm.cmd run lint
+npm.cmd run build
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deployment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The portfolio can be deployed to [Vercel](https://vercel.com/docs/frameworks/nextjs). Set `NEXT_PUBLIC_SITE_URL` to the deployed site origin to enable absolute canonical URLs and sitemap entries.
 
-## Deploy on Vercel
+## Contact
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [GitHub](https://github.com/Vedant-Hegu)
+- [Email](mailto:vedanthegu36@gmail.com)
