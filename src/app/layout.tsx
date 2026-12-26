@@ -15,6 +15,9 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: siteBaseUrl,
+  icons: {
+    icon: "/favicon.svg",
+  },
   title: {
     default: "Vedant Hegu | Hardware, Software & Intelligent Systems",
     template: "%s | Vedant Hegu",
