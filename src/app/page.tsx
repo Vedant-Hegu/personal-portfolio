@@ -1,4 +1,5 @@
 import ProjectsShowcase from "@/components/projects/projects-showcase";
+import GitHubActivity from "@/components/projects/github-activity";
 import RepositoryGallery from "@/components/projects/repository-gallery";
 import NetworkBackground from "@/components/home/network-background";
 import PortfolioNavigation from "@/components/home/portfolio-navigation";
@@ -137,6 +138,7 @@ export default function Home() {
         >
           <div className="mx-auto max-w-[1500px]">
             <ProjectsShowcase />
+            <GitHubActivity />
             <RepositoryGallery />
           </div>
         </section>
